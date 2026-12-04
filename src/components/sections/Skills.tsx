@@ -30,7 +30,7 @@ export function Skills() {
     <section
       id="skills"
       aria-labelledby="skills-title"
-      className="relative overflow-hidden border-y-[3px] border-ink bg-lavender-soft px-5 py-24 sm:px-8 md:py-32"
+      className="relative overflow-hidden border-ink bg-lavender-soft px-5 py-24 sm:px-8 md:py-32"
     >
       <div className="bg-dots pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
       <div className="relative mx-auto max-w-6xl">
