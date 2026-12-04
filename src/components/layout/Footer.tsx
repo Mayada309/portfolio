@@ -1,6 +1,6 @@
-import { photoCredits, profile } from "@/data/portfolio";
 import { Paw } from "@/components/illustrations/Doodles";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
+import { photoCredits, profile } from "@/data/portfolio";
 
 export function Footer() {
   // The page is pre-rendered at build time, so this is the year of the last deploy.

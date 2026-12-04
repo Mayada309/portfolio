@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import * as m from "motion/react-m";
+import Image from "next/image";
 import type { Hobby } from "@/data/portfolio";
 import { accentVar, cn } from "@/lib/accent";
 

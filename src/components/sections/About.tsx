@@ -1,9 +1,9 @@
 import { Code2, Sparkles } from "lucide-react";
-import { developerSide, developerValues, hobbies } from "@/data/portfolio";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Reveal } from "@/components/ui/Reveal";
-import { Polaroid } from "@/components/ui/Polaroid";
 import { Heart, MusicNote, Paw, Sparkle } from "@/components/illustrations/Doodles";
+import { Polaroid } from "@/components/ui/Polaroid";
+import { Reveal } from "@/components/ui/Reveal";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { developerSide, developerValues, hobbies } from "@/data/portfolio";
 
 const byId = Object.fromEntries(hobbies.map((h) => [h.id, h]));
 

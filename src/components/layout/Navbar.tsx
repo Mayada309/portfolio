@@ -1,13 +1,13 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { AnimatePresence } from "motion/react";
 import * as m from "motion/react-m";
-import { Menu, X, ArrowUpRight } from "lucide-react";
-import { navItems, profile } from "@/data/portfolio";
-import { useActiveSection } from "@/lib/useActiveSection";
-import { cn } from "@/lib/accent";
+import { useEffect, useRef, useState } from "react";
 import { Paw } from "@/components/illustrations/Doodles";
+import { navItems, profile } from "@/data/portfolio";
+import { cn } from "@/lib/accent";
+import { useActiveSection } from "@/lib/useActiveSection";
 
 const SECTION_IDS = ["home", ...navItems.map((n) => n.id)] as const;
 const MOBILE_COLORS = ["bg-lavender", "bg-coral", "bg-butter", "bg-mint", "bg-pink", "bg-sky"];

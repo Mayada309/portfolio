@@ -1,13 +1,13 @@
 "use client";
 
-import * as m from "motion/react-m";
 import { ArrowUpRight, Check, Download } from "lucide-react";
-import { profile, projects, type Project } from "@/data/portfolio";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Mockup } from "@/components/mockups/Mockups";
-import { accentSoftBg, accentVar, cn } from "@/lib/accent";
+import * as m from "motion/react-m";
 import { Sparkle } from "@/components/illustrations/Doodles";
+import { Mockup } from "@/components/mockups/Mockups";
 import { ScreenGallery } from "@/components/sections/ScreenGallery";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { type Project, profile, projects } from "@/data/portfolio";
+import { accentSoftBg, accentVar, cn } from "@/lib/accent";
 
 const SIZE: Record<Project["size"], string> = {
   wide: "md:col-span-2",

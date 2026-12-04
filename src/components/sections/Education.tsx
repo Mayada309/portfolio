@@ -1,9 +1,9 @@
 import { CalendarDays, Gauge, GraduationCap, MapPin, Trophy } from "lucide-react";
-import { achievements, education } from "@/data/portfolio";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Reveal } from "@/components/ui/Reveal";
-import { accentBg, accentSoftBg, cn } from "@/lib/accent";
 import { Sparkle } from "@/components/illustrations/Doodles";
+import { Reveal } from "@/components/ui/Reveal";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { achievements, education } from "@/data/portfolio";
+import { accentBg, accentSoftBg, cn } from "@/lib/accent";
 
 const ACH_ICONS = [Trophy, Gauge];
 

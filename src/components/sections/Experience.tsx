@@ -1,13 +1,13 @@
 "use client";
 
-import { useId, useState } from "react";
+import { ArrowUpRight, Briefcase, CalendarDays, ChevronDown, GraduationCap, MapPin } from "lucide-react";
 import { AnimatePresence } from "motion/react";
 import * as m from "motion/react-m";
-import { ArrowUpRight, Briefcase, CalendarDays, ChevronDown, GraduationCap, MapPin } from "lucide-react";
-import { education, experience, type Role } from "@/data/portfolio";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { useId, useState } from "react";
 import { Reveal } from "@/components/ui/Reveal";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Tag } from "@/components/ui/Tag";
+import { education, experience, type Role } from "@/data/portfolio";
 import { accentBg, accentVar, cn } from "@/lib/accent";
 
 const VISIBLE = 3;

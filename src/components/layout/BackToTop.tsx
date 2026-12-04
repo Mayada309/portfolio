@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { ArrowUp } from "lucide-react";
 import { AnimatePresence, useScroll, useSpring } from "motion/react";
 import * as m from "motion/react-m";
-import { ArrowUp } from "lucide-react";
+import { useEffect, useState } from "react";
 
 /** Floating back-to-top button with a scroll-progress ring. */
 export function BackToTop() {

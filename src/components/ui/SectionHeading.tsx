@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { Reveal } from "./Reveal";
 import { cn } from "@/lib/accent";
+import { Reveal } from "./Reveal";
 
 interface SectionHeadingProps {
   index: string;

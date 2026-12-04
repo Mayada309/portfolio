@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { useMotionValue, useSpring } from "motion/react";
 import * as m from "motion/react-m";
+import { useEffect, useState } from "react";
 
 /**
  * Custom cursor: a precise dot plus a soft ring that trails it and grows over

@@ -1,5 +1,5 @@
-import { skillGroups } from "@/data/portfolio";
 import { Sparkle } from "@/components/illustrations/Doodles";
+import { skillGroups } from "@/data/portfolio";
 
 const items = Array.from(new Set(skillGroups.flatMap((g) => g.skills)));
 

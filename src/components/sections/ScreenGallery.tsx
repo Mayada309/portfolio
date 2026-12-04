@@ -1,10 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Expand, X } from "lucide-react";
-import { screenGroups, type Screen, type ScreenGroup } from "@/data/portfolio";
+import Image from "next/image";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Reveal } from "@/components/ui/Reveal";
+import { type Screen, type ScreenGroup, screenGroups } from "@/data/portfolio";
 import { accentVar, cn } from "@/lib/accent";
 
 function BrowserBar({ address, accent }: { address: string; accent: ScreenGroup["accent"] }) {

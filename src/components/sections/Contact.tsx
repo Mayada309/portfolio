@@ -1,11 +1,11 @@
 "use client";
 
+import { ArrowUpRight, Check, Copy, Mail } from "lucide-react";
 import { useState } from "react";
-import { Check, Copy, Mail, ArrowUpRight } from "lucide-react";
-import { profile } from "@/data/portfolio";
-import { Reveal } from "@/components/ui/Reveal";
+import { Heart, Paw, Sparkle } from "@/components/illustrations/Doodles";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
-import { Heart, Sparkle, Paw } from "@/components/illustrations/Doodles";
+import { Reveal } from "@/components/ui/Reveal";
+import { profile } from "@/data/portfolio";
 
 export function Contact() {
   const [copied, setCopied] = useState(false);

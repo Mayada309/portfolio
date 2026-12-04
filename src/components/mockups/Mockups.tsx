@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { MessageSquareText, Mic, Minus, Plus, ShieldCheck, Sparkles } from "lucide-react";
 import { useInView, useReducedMotion } from "motion/react";
-import { Mic, MessageSquareText, Minus, Plus, ShieldCheck, Sparkles } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import type { MockupKind } from "@/data/portfolio";
 import { cn } from "@/lib/accent";
 

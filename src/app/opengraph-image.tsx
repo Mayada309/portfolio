@@ -1,6 +1,6 @@
-import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import { ImageResponse } from "next/og";
 import { profile } from "@/data/portfolio";
 
 /*
@@ -96,7 +96,7 @@ export default async function Image() {
         />
 
         {/* copy */}
-        <div style={{ display: "flex", flexDirection: "column", padding: "56px 0 0 80px", width: 720 }}>
+        <div style={{ display: "flex", flexDirection: "column", padding: "46px 0 0 80px", width: 720 }}>
           <div style={{ fontFamily: "Caveat", fontSize: 44, color: C.purple, lineHeight: 1 }}>Hi there, I&apos;m</div>
 
           <div
@@ -138,7 +138,7 @@ export default async function Image() {
             style={{
               display: "flex",
               alignItems: "center",
-              marginTop: 40,
+              marginTop: 34,
               fontFamily: "Fraunces",
               fontSize: 36,
               letterSpacing: "-0.02em",
@@ -149,7 +149,7 @@ export default async function Image() {
             <span style={{ backgroundColor: `${C.mint}cc`, padding: "0 10px", borderRadius: 8 }}>Problem Solver</span>
           </div>
 
-          <div style={{ display: "flex", alignItems: "flex-start", gap: 12, marginTop: 30 }}>
+          <div style={{ display: "flex", alignItems: "flex-start", gap: 12, marginTop: 26 }}>
             {["React", "Next.js", "TypeScript", "Three.js", "RTL"].map((t) => (
               <div
                 key={t}
@@ -169,17 +169,26 @@ export default async function Image() {
             ))}
           </div>
 
-          <div style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 30, fontSize: 24, color: C.inkSoft }}>
+          {/* call to action, styled like the hero's "Explore my work" button */}
+          <div style={{ display: "flex", alignItems: "center", gap: 20, marginTop: 26 }}>
             <div
               style={{
-                width: 14,
-                height: 14,
+                display: "flex",
+                alignItems: "center",
+                gap: 10,
+                padding: "12px 26px 14px",
                 borderRadius: 999,
-                backgroundColor: C.mint,
-                border: `2px solid ${C.ink}`,
+                backgroundColor: C.purple,
+                color: "#ffffff",
+                border: `3px solid ${C.ink}`,
+                boxShadow: `5px 5px 0 0 ${C.ink}`,
+                fontSize: 26,
+                lineHeight: 1,
               }}
-            />
-            {domain}
+            >
+              See my work →
+            </div>
+            <div style={{ display: "flex", fontSize: 24, color: C.inkSoft }}>{domain}</div>
           </div>
         </div>
 

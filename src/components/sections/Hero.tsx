@@ -1,8 +1,8 @@
-import Image from "next/image";
 import { ArrowDown, Download } from "lucide-react";
-import { profile } from "@/data/portfolio";
+import Image from "next/image";
+import { Blob, Heart, MusicNote, Sparkle, Underline } from "@/components/illustrations/Doodles";
 import { WatchingCat } from "@/components/illustrations/WatchingCat";
-import { Blob, MusicNote, Sparkle, Underline, Heart } from "@/components/illustrations/Doodles";
+import { profile } from "@/data/portfolio";
 
 function SpinningBadge() {
   const text = "SOFTWARE ENGINEER ✦ CAT PERSON ✦ VIOLINIST ✦ ";

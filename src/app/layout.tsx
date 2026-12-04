@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { profile } from "@/data/portfolio";
-import { Providers } from "@/components/layout/Providers";
-import { CursorFollower } from "@/components/layout/CursorFollower";
 import { EasterEggs } from "@/components/illustrations/EasterEggs";
+import { CursorFollower } from "@/components/layout/CursorFollower";
+import { Providers } from "@/components/layout/Providers";
+import { profile } from "@/data/portfolio";
 import "./globals.css";
 
 /*
@@ -54,13 +54,17 @@ const caveat = localFont({
 
 /** Set NEXT_PUBLIC_SITE_URL in production (e.g. https://mayada.dev) for correct absolute OG URLs. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+/** Search result snippet: Google shows ~155 characters. */
 const description =
-  "Mayada Shaaban is a software engineer building React, Next.js and TypeScript apps: AI interfaces, document editors, interactive 3D and bilingual RTL experiences. Also: cats, violin and aerial silks.";
+  "Software engineer building React, Next.js and TypeScript apps: AI interfaces, document editors, interactive 3D and Arabic/English RTL experiences.";
+/** Social cards show ~125 characters before truncating, so they get a shorter line. */
+const shareDescription =
+  "Software engineer building AI interfaces, document editors and interactive 3D with React, Next.js and TypeScript.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} · Software Engineer & Creative Problem Solver`,
+    default: `${profile.name} · Software Engineer`,
     template: `%s · ${profile.name}`,
   },
   description,
@@ -83,7 +87,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     title: `${profile.name} · Software Engineer`,
-    description,
+    description: shareDescription,
     url: "/",
     siteName: profile.name,
     locale: "en_US",
@@ -91,7 +95,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${profile.name} · Software Engineer`,
-    description,
+    description: shareDescription,
   },
   robots: { index: true, follow: true },
 };

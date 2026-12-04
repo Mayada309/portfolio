@@ -1,9 +1,9 @@
 "use client";
 
+import { Box, Braces, FileText, LayoutTemplate, type LucideIcon, Wrench } from "lucide-react";
 import * as m from "motion/react-m";
-import { Box, Braces, FileText, LayoutTemplate, Wrench, type LucideIcon } from "lucide-react";
-import { skillGroups, type SkillIcon } from "@/data/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { type SkillIcon, skillGroups } from "@/data/portfolio";
 import { accentBg, accentSoftBg, cn } from "@/lib/accent";
 
 const ICONS: Record<SkillIcon, LucideIcon> = {
