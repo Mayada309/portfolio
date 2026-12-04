@@ -144,7 +144,7 @@ export default async function Image() {
               letterSpacing: "-0.02em",
             }}
           >
-            Frontend Developer
+            Software Engineer
             <span style={{ fontFamily: "Caveat", fontSize: 46, color: C.purple, margin: "0 12px" }}>&amp;</span>
             <span style={{ backgroundColor: `${C.mint}cc`, padding: "0 10px", borderRadius: 8 }}>Problem Solver</span>
           </div>

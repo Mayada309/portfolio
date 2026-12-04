@@ -31,7 +31,7 @@ export interface Profile {
 export const profile: Profile = {
   name: "Mayada Shaaban",
   firstName: "Mayada",
-  headline: "Frontend Developer & Creative Problem Solver",
+  headline: "Software Engineer & Creative Problem Solver",
   intro:
     "I build modern web apps with React, Next.js and TypeScript, from multi-tenant AI platforms and real-time streaming chat to document editors and interactive 3D on the web. Outside of work you'll find me with a violin, up on aerial silks, or getting out-negotiated by a cat.",
   email: "mayadaelsayed383@gmail.com",
@@ -45,7 +45,7 @@ export const profile: Profile = {
     height: 1000,
   },
   portrait: null,
-  currently: { role: "Frontend Developer", company: "Ilegal Solutions", url: "https://www.ilegalworks.com/en" },
+  currently: { role: "Software Engineer", company: "Ilegal Solutions", url: "https://www.ilegalworks.com/en" },
 };
 
 export const navItems = [
@@ -235,7 +235,7 @@ export const experience: Role[] = [
   {
     company: "Ilegal Solutions",
     url: "https://www.ilegalworks.com/en",
-    title: "Frontend Developer",
+    title: "Software Engineer",
     type: "Full time",
     start: "Jun 2025",
     end: "Present",
@@ -256,7 +256,7 @@ export const experience: Role[] = [
   {
     company: "GameIN",
     url: "https://www.gamein.ae/eg-en",
-    title: "Frontend Developer",
+    title: "Software Engineer",
     type: "Full time",
     start: "Nov 2023",
     end: "Jun 2025",

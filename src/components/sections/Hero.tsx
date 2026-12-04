@@ -5,15 +5,18 @@ import { WatchingCat } from "@/components/illustrations/WatchingCat";
 import { Blob, MusicNote, Sparkle, Underline, Heart } from "@/components/illustrations/Doodles";
 
 function SpinningBadge() {
-  const text = "FRONTEND DEV ✦ CAT PERSON ✦ VIOLINIST ✦ ";
+  const text = "SOFTWARE ENGINEER ✦ CAT PERSON ✦ VIOLINIST ✦ ";
   return (
     <div className="relative grid size-28 place-items-center rounded-full border-2 border-ink bg-butter shadow-pop sm:size-32">
       <svg viewBox="0 0 120 120" className="absolute inset-0 size-full animate-spin-slow" aria-hidden="true">
         <defs>
           <path id="badge-circle" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" />
         </defs>
-        <text className="fill-ink font-sans text-[10.5px] font-bold tracking-[0.18em]">
-          <textPath href="#badge-circle">{text}</textPath>
+        <text className="fill-ink font-sans text-[10.5px] font-bold">
+          {/* textLength = the circle's length (2π·44 ≈ 276), so the phrase wraps exactly once */}
+          <textPath href="#badge-circle" textLength="275" lengthAdjust="spacing">
+            {text}
+          </textPath>
         </text>
       </svg>
       <Heart className="size-8 text-coral" />
@@ -96,7 +99,7 @@ export function Hero() {
           <p
             className="hero-rise mt-8 [--d:0.26s] max-w-xl font-display text-[clamp(1.35rem,3.2vw,2rem)] font-medium leading-tight tracking-tight text-balance"
           >
-            Frontend Developer <span className="font-hand text-[1.2em] text-purple">&amp;</span>{" "}
+            Software Engineer <span className="font-hand text-[1.2em] text-purple">&amp;</span>{" "}
             <span className="mark [--hl:var(--mint)]">Creative Problem Solver</span>
           </p>
 

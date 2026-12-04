@@ -55,18 +55,18 @@ const caveat = localFont({
 /** Set NEXT_PUBLIC_SITE_URL in production (e.g. https://mayada.dev) for correct absolute OG URLs. */
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const description =
-  "Mayada Shaaban is a frontend developer building React, Next.js and TypeScript apps: AI interfaces, document editors, interactive 3D and bilingual RTL experiences. Also: cats, violin and aerial silks.";
+  "Mayada Shaaban is a software engineer building React, Next.js and TypeScript apps: AI interfaces, document editors, interactive 3D and bilingual RTL experiences. Also: cats, violin and aerial silks.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} · Frontend Developer & Creative Problem Solver`,
+    default: `${profile.name} · Software Engineer & Creative Problem Solver`,
     template: `%s · ${profile.name}`,
   },
   description,
   keywords: [
     "Mayada Shaaban",
-    "Frontend Developer",
+    "Software Engineer",
     "React",
     "Next.js",
     "Angular",
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     type: "profile",
-    title: `${profile.name} · Frontend Developer`,
+    title: `${profile.name} · Software Engineer`,
     description,
     url: "/",
     siteName: profile.name,
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} · Frontend Developer`,
+    title: `${profile.name} · Software Engineer`,
     description,
   },
   robots: { index: true, follow: true },
@@ -105,7 +105,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: profile.name,
-  jobTitle: "Frontend Developer",
+  jobTitle: "Software Engineer",
   email: `mailto:${profile.email}`,
   url: siteUrl,
   sameAs: [profile.github, profile.linkedin],
