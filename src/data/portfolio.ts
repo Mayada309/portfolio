@@ -382,6 +382,164 @@ export const projects: Project[] = [
 ];
 
 /* ------------------------------------------------------------------ */
+/* Real screens — product designs & live site captures               */
+/* ------------------------------------------------------------------ */
+
+export interface Screen {
+  id: string;
+  title: string;
+  caption: string;
+  image: SiteImage;
+}
+
+export interface ScreenGroup {
+  id: string;
+  company: string;
+  label: string;
+  url: string;
+  /** Text shown in the fake browser address bar. */
+  address: string;
+  accent: Accent;
+  note: string;
+  screens: Screen[];
+}
+
+export const screenGroups: ScreenGroup[] = [
+  {
+    id: "ilegal",
+    company: "Ilegal Solutions",
+    label: "ILegal product",
+    url: "https://www.ilegalworks.com/en",
+    address: "ILegal product · design",
+    accent: "lavender",
+    note: "Screens from the ILegal product designs I built into the app.",
+    screens: [
+      {
+        id: "ilegal-drafting",
+        title: "Drafting & collaboration",
+        caption: "Section navigator, tracked-changes redlines and an activity feed with threaded comments.",
+        image: {
+          src: "/images/work/ilegal-drafting.jpg",
+          alt: "ILegal contract editor showing a Master Services Agreement with sections on the left, a redlined payment clause in the middle and a comments feed on the right",
+          width: 1600,
+          height: 942,
+        },
+      },
+      {
+        id: "ilegal-review",
+        title: "Review & approval",
+        caption: "Open comments, proposed redlines, reviewer status and section assignments in one view.",
+        image: {
+          src: "/images/work/ilegal-review.jpg",
+          alt: "ILegal review dashboard with counters for open comments, redlines and approvals, a list of review items and a team panel with approval statuses",
+          width: 1600,
+          height: 1143,
+        },
+      },
+      {
+        id: "ilegal-signatures",
+        title: "Signature tracking",
+        caption: "Who has signed, who is pending, and a live signature activity log.",
+        image: {
+          src: "/images/work/ilegal-signatures.jpg",
+          alt: "ILegal signatures tab listing signatories with signed and pending statuses, remind buttons and a signature activity timeline",
+          width: 1600,
+          height: 950,
+        },
+      },
+      {
+        id: "ilegal-send-for-review",
+        title: "Send for review",
+        caption: "Pick reviewers for a contract and follow each one's decision.",
+        image: {
+          src: "/images/work/ilegal-send-for-review.jpg",
+          alt: "ILegal send-for-review screen with contract details and a list of selected reviewers marked approved, rejected or pending",
+          width: 1600,
+          height: 928,
+        },
+      },
+      {
+        id: "ilegal-metadata",
+        title: "Contract metadata",
+        caption: "Structured contract details with a live completion tracker for required fields.",
+        image: {
+          src: "/images/work/ilegal-metadata.jpg",
+          alt: "ILegal metadata form for a Master Services Agreement with sections for basic information, parties, key dates, renewal and governance, plus a 75% completion panel",
+          width: 1600,
+          height: 1534,
+        },
+      },
+      {
+        id: "ilegal-summarize",
+        title: "AI summarization",
+        caption: "Document preview beside an AI summary with adjustable length and OCR toggle.",
+        image: {
+          src: "/images/work/ilegal-summarize.jpg",
+          alt: "ILegal summarize screen with a scanned document preview on the left and the generated summary text on the right",
+          width: 1600,
+          height: 1009,
+        },
+      },
+    ],
+  },
+  {
+    id: "gamein",
+    company: "GameIN",
+    label: "gamein.ae",
+    url: "https://www.gamein.ae/eg-en",
+    address: "gamein.ae/eg-en",
+    accent: "mint",
+    note: "Captured from the live GameIN website.",
+    screens: [
+      {
+        id: "gamein-home",
+        title: "Home",
+        caption: "Animated orbit hero with service icons, Clutch rating and key stats.",
+        image: {
+          src: "/images/work/gamein-home.jpg",
+          alt: "GameIN homepage hero on a dark teal background with service icons arranged along an arc and stats for clients, solutions and satisfaction",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        id: "gamein-solutions",
+        title: "Solutions by industry",
+        caption: "Industry tabs with a carousel of case cards, outcomes and embedded video.",
+        image: {
+          src: "/images/work/gamein-solutions.jpg",
+          alt: "GameIN solutions page with industry filter tabs and a card describing an AI virtual assistant with outcome metrics",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        id: "gamein-vr",
+        title: "Virtual reality services",
+        caption: "Full-bleed 3D city hero for the VR solutions page.",
+        image: {
+          src: "/images/work/gamein-vr.jpg",
+          alt: "GameIN Virtual Reality Solutions page with a large title over an illustrated 3D city on a circular platform",
+          width: 1600,
+          height: 1000,
+        },
+      },
+      {
+        id: "gamein-immersive",
+        title: "Immersive technology",
+        caption: "Services slider covering VR, AR/MR and 360° virtual tours.",
+        image: {
+          src: "/images/work/gamein-immersive.jpg",
+          alt: "GameIN immersive technology section with a VR headset photo behind cards for virtual reality, AR and MR, and virtual tours",
+          width: 1600,
+          height: 950,
+        },
+      },
+    ],
+  },
+];
+
+/* ------------------------------------------------------------------ */
 /* Education & achievements                                           */
 /* ------------------------------------------------------------------ */
 

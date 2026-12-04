@@ -7,6 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Mockup } from "@/components/mockups/Mockups";
 import { accentSoftBg, accentVar, cn } from "@/lib/accent";
 import { Sparkle } from "@/components/illustrations/Doodles";
+import { ScreenGallery } from "@/components/sections/ScreenGallery";
 
 const SIZE: Record<Project["size"], string> = {
   wide: "md:col-span-2",
@@ -98,9 +99,9 @@ export function Projects() {
           }
           intro={
             <>
-              Professional contributions from my roles at Ilegal Solutions and GameIN. The previews are{" "}
-              <span className="mark [--hl:var(--pink)]">illustrations</span>, not product screenshots. Hover
-              over them to see them move.
+              Professional contributions from my roles at Ilegal Solutions and GameIN. The card previews are{" "}
+              <span className="mark [--hl:var(--pink)]">illustrations</span> (hover to see them move), and real
+              product screens follow below.
             </>
           }
         />
@@ -139,6 +140,8 @@ export function Projects() {
             </div>
           </m.div>
         </div>
+
+        <ScreenGallery />
       </div>
     </section>
   );

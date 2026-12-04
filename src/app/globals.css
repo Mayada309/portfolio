@@ -157,6 +157,17 @@ html.custom-cursor * {
   cursor: none !important;
 }
 
+/* Modal dialogs render in the browser's top layer, above the custom cursor,
+   so bring the native cursor back while one is open. */
+html.custom-cursor dialog[open],
+html.custom-cursor dialog[open] *,
+html.custom-cursor dialog[open]::backdrop {
+  cursor: auto !important;
+}
+html.custom-cursor dialog[open] :is(a, button, [role="button"]) {
+  cursor: pointer !important;
+}
+
 ::selection {
   background: var(--butter);
   color: var(--ink);
